@@ -1,3 +1,7 @@
-''' type of error 
-1 . synatax error : in this error there is a issue in the
-syntex of the code'
+#proram to demonatrate the use of type 
+age = 10
+wight = 23.7
+studentname = 'adiil'
+print(type(age))
+print(type(wight))
+print(type(studentname ))
